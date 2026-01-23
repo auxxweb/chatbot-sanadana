@@ -41,9 +41,9 @@ npm run dev  # or: npm start
 ```
 
 ### Webhook setup (Meta)
-- Set callback URL to: `https://<your-domain>/webhook`
-- Verify token must match `VERIFY_TOKEN`
-- Subscribe to `messages` events
+- **Callback URL must be:** `https://<your-domain>/webhook` (must include `/webhook` at the end)
+- Verify token must match `VERIFY_TOKEN` from your `.env` file
+- Subscribe to `messages` events in Meta dashboard
 
 ### Notes
 - Buttons: interactive reply buttons (Hair Problems, Piles / Digestion, View Catalog).
